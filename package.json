@@ -1,0 +1,17 @@
+{
+  "name": "cryptography-scale-security",
+  "version": "1.0.0",
+  "description": "A scalable CommonJS cryptography security toolkit for authentication, encryption, HMAC, token handling, and validation.",
+  "main": "src/solve.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0"
+  }
+}
